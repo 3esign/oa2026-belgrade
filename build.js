@@ -66,6 +66,7 @@ ${accent ? `<style>:root{--accent:${accent}}</style>` : ''}
 <header class="top"><div class="wrap">
 <a class="mark" href="index.html">OA2026 <span>·</span> Belgrade</a>
 <nav class="nav" aria-label="Main">${nav}</nav>
+<a class="studio-link" href="https://3esign.github.io/oa2026-studio/studio/" title="Interactive studio: map, timeline and comparison, with a source for every claim">Studio <span aria-hidden="true">↗</span></a>
 </div></header>
 <main id="main">
 ${body}
