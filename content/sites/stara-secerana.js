@@ -98,7 +98,7 @@ module.exports = {
     { tag: 'Wire factory to culture', name: 'F1963, Busan', note: 'A wire-rope factory of 1963 reopened as a cultural complex; old trusses and steel plate were reused, and the former water-treatment plant became a garden.', url: 'https://nclurbandesign.org/the-urban-regeneration-project-f1963/' },
     { tag: 'Steel reused on site', name: 'Oil Tank Culture Park, Seoul', note: 'Six oil tanks opened as a park in 2017. One new building is made from the steel of two dismantled tanks.', url: 'https://english.seoul.go.kr/oil-tank-culture-park/' },
     { tag: 'Factory to museum', name: 'Cheongju Culture Factory', note: 'A tobacco factory turned into a cultural quarter and a branch of the national museum of modern art, with its chimney kept.', url: 'https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=15139' },
-    { tag: 'Industrial complex as World Heritage', name: 'Zollverein, Essen', note: 'A coal mine and coking plant kept whole and given cultural uses.', url: 'https://whc.unesco.org/en/list/975' }
+    { tag: 'Industrial complex as World Heritage', name: 'Zollverein, Essen', note: 'A coal mine and coking plant whose complete installations survive through adaptive reuse, now also used for art and culture.', url: 'https://whc.unesco.org/en/list/975' }
   ],
   care: {
     say: [

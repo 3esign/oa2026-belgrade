@@ -91,10 +91,10 @@ module.exports = {
   },
   l2question: 'The grandstand lost its roof in the 1999 fire, and no report since 2019 says it was rebuilt. What would a light, reversible, digitally fabricated roof owe to the structure beneath it?',
   precedents: [
-    { tag: 'Modern concrete grandstand, restored', name: 'Hipódromo de la Zarzuela, Madrid', note: 'Eduardo Torroja’s thin shell canopies over the stands, protected and restored.', url: 'https://docomomoiberico.com/en/buildings/hipodromo-de-la-zarzuela/' },
-    { tag: 'Listed racecourse, revived stand', name: 'Ippodromo San Siro, Milan', note: 'A protected racecourse of 1920 whose public grandstand was restored in 2021 and revived with concerts.', url: 'https://www.lombardiabeniculturali.it/architetture/schede/LMD80-00939/' },
-    { tag: 'Open ground kept by public vote', name: 'Tempelhofer Feld, Berlin', note: 'Not a racecourse but an airfield, kept as open ground after a referendum in 2014. Not checked in our dossier.', url: 'https://www.berlin.de/en/attractions-and-sights/3561883-3104052-tempelhofer-feld.en.html' },
-    { tag: 'A warning', name: 'Hipodrom Stožice, Ljubljana', note: 'A racecourse of 1957 that the city’s strategy to 2035 assigns to a football training centre.', url: 'https://sl.wikipedia.org/wiki/Hipodrom_Sto%C5%BEice' }
+    { tag: 'Modern concrete grandstand, restored', name: 'Hipódromo de la Zarzuela, Madrid', note: 'Thin concrete shell canopies by Arniches, Domínguez and Torroja, opened in 1941, declared a monument in 2009 and restored in 2008–2015.', url: 'https://docomomoiberico.com/en/buildings/hipodromo-de-la-zarzuela/' },
+    { tag: 'Listed racecourse, revived stand', name: 'Ippodromo San Siro, Milan', note: 'A listed racecourse in service since 1920. Its former secondary grandstand reopened restored in July 2024, with races and a concert.', url: 'https://www.lombardiabeniculturali.it/architetture/schede/LMD80-00939/' },
+    { tag: 'Open ground kept by public vote', name: 'Tempelhofer Feld, Berlin', note: 'A former airfield, open to the public since 2010 and kept whole as open ground by a law that followed the referendum of May 2014.', url: 'https://www.berlin.de/en/attractions-and-sights/3561883-3104052-tempelhofer-feld.en.html' },
+    { tag: 'A warning', name: 'Hipodrom Stožice, Ljubljana', note: 'A racecourse of 1957. The city’s sport strategy to 2035 plans a football training centre in the racecourse area without saying what happens to the track.', url: 'https://sl.wikipedia.org/wiki/Hipodrom_Sto%C5%BEice' }
   ],
   care: {
     say: [

@@ -35,7 +35,7 @@ When a fact changes, update the text, its source and the `CHECKED` date in `buil
 
 ## Sources and limits
 
-The research was assembled with AI assistance from public sources on 2 December 2026. On 3 December 2026 every page was aligned with the site dossiers of the companion studio (https://3esign.github.io/oa2026-studio/), whose claims were checked against opened sources in four rounds. Two of the five situations are changing week by week. Each site page has a “Not confirmed” section; read it before citing anything.
+The research was assembled with AI assistance from public sources on 2 December 2026. On 3 December 2026 every page was aligned with the site dossiers of the companion studio (https://3esign.github.io/oa2026-studio/), whose claims were checked against opened sources in five rounds. Two of the five situations are changing week by week. Each site page has a “Not confirmed” section; read it before citing anything.
 
 ## Credits and licences
 

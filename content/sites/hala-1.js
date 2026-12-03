@@ -16,11 +16,11 @@ module.exports = {
     { photo: 'hala1-bridge', alt: 'The round hall seen across a paved forecourt, with the pylon and cables of the Ada Bridge behind it.', caption: 'Hall 1 in 2021, with the Ada Bridge behind.' }
   ],
   facts: [
-    ['Authors', 'Milorad Pantović (architecture), who won the competition with Vladeta Maksimović and then carried out a much-changed design alone; engineers Branko Žeželj (structure, IMS Institute) and Milan Krstić'],
+    ['Authors', 'Milorad Pantović (architecture), who won the competition of 1953–54 with Vladeta Maksimović and then carried out a much-changed design alone; engineers Branko Žeželj (structure, IMS Institute) and Milan Krstić'],
     ['Built', 'Decision to renew the Fair on 24 April 1954; works began in June 1955; opened on 23 August 1957'],
     ['Dome', '109 m across at the outer ring, the figure usually given as the span (DOCOMOMO Serbia). The dome itself is 97.5 m across and the foundations 107 m; the ribs are clamped into a rigid ring 94 m across. Guinness World Records gives a building diameter of 106 m over the 94 m ring. The 120 m in some press reports matches no measured element.'],
     ['Height and area', '30.78 m at the crown; 21,280 m² of floor area, of which 15,030 m² is exhibition space. The 32,945 m² sometimes quoted appears to add the exhibition space of Hall 4.'],
-    ['Structure', 'Precast reinforced-concrete ribs on a hollow prestressed ring, carried by V-shaped columns. Sources differ on their number: twelve in one account, eight in the DOCOMOMO Serbia register sheet.'],
+    ['Structure', 'Precast reinforced-concrete ribs on a hollow prestressed ring, carried by eight V-shaped columns.'],
     ['Protection', 'Cultural monument since 2009 (Official Gazette 16/09), Hall 1 only, with no category of exceptional or great importance. Halls 2 and 3 have no formal protection.'],
     ['Ownership', 'Hall 1 belongs to the Republic of Serbia, according to official statements. A contract of 16 March 2023 was to pass the rest of the Fair’s land to Belgrade Waterfront; its terms and price are not public. In August 2026 Fair land and halls outside Hall 1 went to a new state company, Sava Properties 2026.'],
     ['December 2026', 'Still used by the Fair. The 69th Book Fair was held in Halls 1, 1A, 2A and 4 in October 2026, and the New Year Fair is in Hall 1 from 11 to 30 December.']
@@ -39,7 +39,7 @@ module.exports = {
   ],
   history: [
     ['1937', 'The first Belgrade fairground (Staro sajmište) opens on the left bank of the Sava. During the Second World War it becomes the Sajmište camp, and continuing the fair there is later considered inappropriate.'],
-    ['1954–55', 'On 24 April 1954 the decision is taken to renew the Fair on the right bank, and a design competition is held. Milorad Pantović, who won with Vladeta Maksimović, becomes the sole author of a much-changed design; engineers Branko Žeželj and Milan Krstić join the team. Works begin in June 1955.'],
+    ['1954–55', 'The design competition, announced in 1953, closes on 21 April 1954; on 24 April 1954 the decision is taken to renew the Fair on the right bank. Milorad Pantović, who won with Vladeta Maksimović, becomes the sole author of a much-changed design; engineers Branko Žeželj and Milan Krstić join the team. Works begin in June 1955.'],
     ['23 Aug 1957', 'The new Fair opens, twenty years after the old fairground, with the International Technical Fair: 1,500 exhibitors from 28 countries. The complex has three large domes, Halls 1, 2 and 3, and a dozen smaller halls.'],
     ['1957–1963/65', 'Hall 1 is the largest dome in the world: until 1965 by one account, until 1963 according to Wikipedia’s list of largest domes. It still holds the Guinness record for the largest prestressed concrete dome.'],
     ['1957–2011', 'The Book Fair, held at the Fair since 1957, car shows, and concerts from 1966 to 2011, from Bijelo dugme and Riblja čorba to Iron Maiden and Deep Purple, make the hall part of the memory of several generations.'],
@@ -108,8 +108,8 @@ module.exports = {
   l2question: 'In 2023 one column was still settling. What should be measured, modelled and monitored before anything is hung, built or sung under this dome?',
   precedents: [
     { tag: 'Dome kept as an event hall', name: 'Centennial Hall, Wrocław', note: 'A reinforced-concrete dome of 1913, a World Heritage site, that still works as a hall for large events.', url: 'https://whc.unesco.org/en/list/1165' },
-    { tag: 'Shell turned commercial', name: 'CNIT, Paris La Défense', note: 'An exhibition shell of 1958, later filled with offices, shops and a conference centre. A measure of the risk.', url: 'https://en.wikipedia.org/wiki/Centre_of_New_Industries_and_Technologies' },
-    { tag: 'Modern heritage erased', name: 'Dongdaemun Stadium, Seoul', note: 'Demolished in 2008 for the Dongdaemun Design Plaza. The counter-example students from Korea know first hand.', url: 'https://en.wikipedia.org/wiki/Dongdaemun_Stadium' },
+    { tag: 'Shell turned commercial', name: 'CNIT, Paris La Défense', note: 'An exhibition hall of 1958, gutted in 1989 for offices and a hotel and given shops in 2009. A measure of the risk.', url: 'https://en.wikipedia.org/wiki/Centre_of_New_Industries_and_Technologies' },
+    { tag: 'Modern heritage erased', name: 'Dongdaemun Stadium, Seoul', note: 'Demolished in 2007–08 for the Dongdaemun Design Plaza. The counter-example students from Korea know first hand.', url: 'https://en.wikipedia.org/wiki/Dongdaemun_Stadium' },
     { tag: 'The record', name: 'Guinness World Records', note: 'The entry for the largest prestressed concrete dome, with the dimensions quoted above.', url: 'https://www.guinnessworldrecords.com/world-records/404505-largest-prestressed-concrete-dome' }
   ],
   care: {
@@ -143,7 +143,7 @@ module.exports = {
   ],
   open: [
     'How long Hall 1 was the largest dome in the world: until 1963 or 1965.',
-    'The number of main V-columns: twelve or eight.',
+    'When the design competition was announced: May 1953, or shortly after 24 November 1953.',
     'Whether Hall 1 was ever categorised, and the publication date of Official Gazette 16/09.',
     'The legal status, dimensions and structure of Halls 2 and 3.',
     'Whether the settlement of 83 mm has continued since 2023, and the findings of the 2025 IMS inspection.',

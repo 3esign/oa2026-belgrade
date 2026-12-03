@@ -81,7 +81,7 @@ module.exports = {
       'Two stones on a presumably concrete structure: rough Kosjerić stone and polished Brač marble. Repair depends on whether the same quarries can still supply, on tolerances, and on how new stone sits beside old.',
       'No comprehensive public assessment since 2014. Cores, reinforcement, cracks and slabs all need investigation.',
       'The documentation gap is itself a project: terrestrial laser scanning and street-level photogrammetry, leading to an HBIM model with damage layers.',
-      'A drone survey over military property would most likely need permission from the Ministry of Defence.',
+      'A drone survey over a complex still partly used by the Ministry of Defence would most likely need its permission.',
       'Fabrication: CNC and robotic stone cutting for replacement cladding; 3D-printed formwork for concrete elements.',
       'A digital twin for crack monitoring would make decisions less dependent on a single signature.'
     ],
@@ -100,8 +100,8 @@ module.exports = {
   l2question: 'No public 3D record of the complex exists. What would an open survey made from the street make possible, and what should a repair in Kosjerić stone look like in 2026?',
   precedents: [
     { tag: 'Ruin kept, new building beside it', name: 'Kaiser Wilhelm Memorial Church, Berlin', note: 'The bombed tower is preserved as a memorial next to a new church by Egon Eiermann.', url: 'https://www.gedaechtniskirche-berlin.de/' },
-    { tag: 'Traces kept inside a working building', name: 'Reichstag, Berlin', note: 'Rebuilt for parliament by Foster + Partners, with wartime graffiti left visible on the walls.', url: 'https://en.wikipedia.org/wiki/Reichstag_building' },
-    { tag: 'Reconstruction as it was', name: 'Old Bridge, Mostar', note: 'Destroyed in 1993, rebuilt with traditional techniques and inscribed by UNESCO.', url: 'https://whc.unesco.org/en/list/946' },
+    { tag: 'Traces kept inside a working building', name: 'Reichstag, Berlin', note: 'Converted by Norman Foster for the Bundestag, which took the building over in April 1999. Red Army graffiti of 1945, found during the works, were conserved and left visible.', url: 'https://www.bundestag.de/resource/blob/690546/flyer_graffiti_en.pdf' },
+    { tag: 'Reconstruction as it was', name: 'Old Bridge, Mostar', note: 'Destroyed in 1993, rebuilt as close as possible to the original with the same technology and materials, and reopened in 2004. Inscribed by UNESCO.', url: 'https://whc.unesco.org/en/list/946' },
     { tag: 'Listed as endangered', name: 'Europa Nostra, 7 Most Endangered 2025', note: 'The international assessment of this complex, with the mission report.', url: 'https://7mostendangered.eu/sites/generalstab-modernist-complex-in-belgrade-serbia/' }
   ],
   care: {
@@ -118,7 +118,7 @@ module.exports = {
       'Images that aestheticise destruction.'
     ],
     onsite: [
-      'This is military property. Photograph only from public ground, from the opposite pavement, and only the facades.',
+      'The Ministry of Defence still uses part of the complex, and in May 2025 a soldier stopped a press crew from photographing it. Photograph only from public ground, from the opposite pavement, and only the facades.',
       'Stop at once if security asks. In May 2025 a soldier stopped a news crew photographing the building.',
       'Do not enter any part of the complex. In January 2026 the Ministry itself cited a risk of further collapse.',
       'The best views of the “gate” are from lower down Nemanjina street and from the crossing with Kneza Miloša.'

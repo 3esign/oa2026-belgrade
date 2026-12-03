@@ -96,9 +96,9 @@ module.exports = {
   l2question: 'What can be documented, interpreted and commemorated here without owning the land or touching the fabric?',
   precedents: [
     { tag: 'Paired site, Belgrade', name: 'Staro Sajmište', note: 'The second phase of the Holocaust in Serbia, across the Sava. The same law binds both sites into one memorial system.', url: 'https://ester.rs/en/istorijski-kontekst/concentration-camp-at-staro-sajmiste/' },
-    { tag: 'Barracks and new museum', name: 'Kazerne Dossin, Mechelen', note: 'A transit camp in a city-centre barracks, interpreted by a museum built facing it.', url: 'https://kazernedossin.eu/en/' },
-    { tag: 'Excavated trace, neutral pavilion', name: 'Topography of Terror, Berlin', note: 'Exposed foundations and a restrained documentation centre on the site of the Gestapo and SS headquarters.', url: 'https://www.topographie.de/en/' },
-    { tag: 'Memorial beside lived-in housing', name: 'Shoah Memorial, Drancy', note: 'A memorial building facing the Cité de la Muette, the former internment camp, where people still live.', url: 'https://drancy.memorialdelashoah.org/' }
+    { tag: 'Barracks and new museum', name: 'Kazerne Dossin, Mechelen', note: 'A transit camp in barracks of 1756, with a new museum opposite, opened in 2012.', url: 'https://kazernedossin.eu/en/' },
+    { tag: 'Excavated trace, documentation centre', name: 'Topography of Terror, Berlin', note: 'The excavated basement walls of the Gestapo and SS headquarters, kept as an open exhibition trench beside a documentation centre opened in 2010.', url: 'https://www.topographie.de/en/' },
+    { tag: 'Memorial beside lived-in housing', name: 'Shoah Memorial, Drancy', note: 'A memorial building of 2012 facing the Cité de la Muette, the former internment camp, whose flats took in tenants again from 1948.', url: 'https://drancy.memorialdelashoah.org/' }
   ],
   care: {
     say: [
