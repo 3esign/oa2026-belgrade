@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 // Checks the built site: internal links and assets resolve, nothing private leaked.
+// Public mailing-list archive URLs (mail-archive.com) contain a list address and are allowed as sources.
 // Usage: node tools/check.js            (offline checks)
 //        node tools/check.js --links    (also request every external link)
 const fs = require('fs'), path = require('path');
@@ -12,7 +13,7 @@ for (const f of pages) {
   const ids = new Set([...html.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]));
   const dup = [...html.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]).filter((v, i, a) => a.indexOf(v) !== i);
   if (dup.length) { bad++; console.log('DUPLICATE ID', f, dup.join(',')); }
-  for (const re of FORBIDDEN) { const m = html.replace(/<script[^>]*src=[^>]*><\/script>/g, '').match(re); if (m) { bad++; console.log('PRIVATE?', f, JSON.stringify(m[0])); } }
+  for (const re of FORBIDDEN) { const m = html.replace(/<script[^>]*src=[^>]*><\/script>/g, '').replace(/https:\/\/www\.mail-archive\.com\/[^"]+/g, '').match(re); if (m) { bad++; console.log('PRIVATE?', f, JSON.stringify(m[0])); } }
   for (const m of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
     const u = m[1].replace(/&amp;/g, '&');
     if (/^https?:/.test(u)) { if (!ext.has(u)) ext.set(u, new Set()); ext.get(u).add(f); continue; }

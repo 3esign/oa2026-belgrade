@@ -42,15 +42,15 @@ exports.context = {
 <span class="asof">As of ${CHECKED}</span>
 <h2>A change of majority, not yet of government</h2>
 <p>Parliamentary elections were held on 25 October 2026. The Student List (<i>Studentska lista</i>), which grew out of the student protest movement, won 140 of the 250 seats and came first in all seventeen municipalities of Belgrade (${a('https://crta.plus/sr/updates/konacni-rezultati-parlamentarnih-izbora-2026/', 'CRTA, final results')}; ${a('https://n1info.rs/vesti/studentska-lista-pobedila-u-svih-17-opstina-u-beogradu/', 'N1')}).</p>
-<p>Parliament was constituted between 17 and 19 November. By late November no prime minister-designate had been named and no government formed (${a('https://beta.rs/content/256440-bakic-studentska-lista-jos-uvek-nije-poznato-ko-ce-biti-mandatar-nove-vlade-srbije', 'Beta')}). Presidential elections are scheduled for 27 December 2026.</p>
+<p>On 17 November the mandates of all 250 deputies were verified and the Assembly was constituted, which started the 90-day deadline for forming a government. By late November no prime minister-designate had been named and no government formed (${a('https://beta.rs/content/256440-bakic-studentska-lista-jos-uvek-nije-poznato-ko-ce-biti-mandatar-nove-vlade-srbije', 'Beta')}). Presidential elections are scheduled for 27 December 2026.</p>
 <p>There was no city election. The Belgrade city assembly sits in its previous composition, so the city and the republic are for now governed by different majorities.</p>
-<p>For the workshop this means that the decisions of 2024 and 2025 on the Generalštab, the Fair and Belgrade Waterfront are still legally in force, while the new majority says it will review them. One of its deputies put it this way on 2 December: the Generalštab has been won, and he hopes the Fair will be too (${a('https://www.danas.rs/vesti/ekonomija/studentska-lista-beogradski-sajam-beograd-na-vodi/', 'Danas')}). Check the news again before your final presentation.</p>
+<p>For the workshop this means that the decisions of 2024 and 2025 on the Generalštab, the Fair and Belgrade Waterfront are still legally in force, while the new majority has announced that it will suspend the special laws or align them with ordinary law, and review the EXPO contracts. One of its deputies put it this way on 2 December: the Generalštab has been won, and he hopes the Fair will be too (${a('https://www.danas.rs/vesti/ekonomija/studentska-lista-beogradski-sajam-beograd-na-vodi/', 'Danas')}). Check the news again before your final presentation.</p>
 </section>
 
 <section class="sec prose" id="host">
 <span class="kicker">The host</span>
 <h2>The Academy is also a party to the debate</h2>
-<p>The workshop meets in the Gallery of Science and Technology of the Serbian Academy of Sciences and Arts (SANU). In 2024 the Academy’s Executive Board asked that the whole Fair complex be declared a cultural monument, with protection for Halls 1, 2 and 3 and the entrance ensemble, and that the Generalštab be given the status of cultural property of exceptional importance, with an international competition for its restoration (${a('https://www.politika.rs/sr/clanak/619252/SANU-Beogradski-sajam-proglasiti-za-spomenik-kulture-kompleks-Generalstaba-za-kulturno-dobro', 'Politika')}; ${a('https://n1info.rs/vesti/sanu-izricito-protiv-rusenja-i-promene-namene-sajma-i-generalstaba-bio-bi-to-nenadoknadiv-gubitak/', 'N1')}). The architects and engineers of both complexes were members of the Academy.</p>
+<p>The workshop meets in the Gallery of Science and Technology of the Serbian Academy of Sciences and Arts (SANU). In 2024 the Academy’s Executive Board asked that the whole Fair complex be declared a cultural monument, with protection for Halls 1, 2 and 3 and the entrance ensemble, and that the Generalštab be given the status of cultural property of exceptional importance, with an international competition for its restoration (${a('https://www.politika.rs/sr/clanak/619252/SANU-Beogradski-sajam-proglasiti-za-spomenik-kulture-kompleks-Generalstaba-za-kulturno-dobro', 'Politika')}; ${a('https://n1info.rs/vesti/sanu-izricito-protiv-rusenja-i-promene-namene-sajma-i-generalstaba-bio-bi-to-nenadoknadiv-gubitak/', 'N1')}).</p>
 <p>In November 2025 a declaration on the fate of the Fair and the Generalštab was signed by 6,772 professionals (${a('https://www.danas.rs/kultura/sanu-beogradski-sajam-generalstab/', 'Danas')}).</p>
 <p>The host therefore has a public position on two of the five sites. That is useful, because sources and people are close at hand. It is also a reason to be careful: the workshop itself takes no side.</p>
 </section>
@@ -59,22 +59,25 @@ exports.context = {
 <span class="kicker">The riverbank</span>
 <h2>Belgrade Waterfront, the Fair and EXPO 2027</h2>
 <ol class="tl">
-<li><span class="when">Mar 2023</span><p>The Fair’s property is transferred to the State and on to the Belgrade Waterfront project.</p></li>
-<li><span class="when">2024</span><p>A draft plan foresees towers of 70–120 m on the fairground, keeping only Hall 1.</p></li>
-<li><span class="when">Jul 2025</span><p>After the public review, the commission keeps Halls 1, 2 and 3 with public uses. A workshop building on the quay is demolished the same month, amid protests (${a('https://nova.rs/vesti/drustvo/kako-smo-stigli-do-rusenja-sajma-samo-je-jedan-nacin-odbrane/', 'Nova')}).</p></li>
-<li><span class="when">6 Oct 2025</span><p>The Government formally adds the Fair to the Belgrade Waterfront plan.</p></li>
+<li><span class="when">16 Mar 2023</span><p>A contract provides for the Fair’s land to pass to Belgrade Waterfront. Hall 1 stays with the State. The contract and the price are not public.</p></li>
+<li><span class="when">Aug 2024</span><p>At the early public review of the plan extension, a residents’ association reports residential buildings of 70–120 m on the fairground.</p></li>
+<li><span class="when">Jun 2025</span><p>The draft on public review until 19 June would demolish every hall except Hall 1.</p></li>
+<li><span class="when">Jul 2025</span><p>The “Slikarnica” building on the quay is demolished; the Fair says two illegal structures were removed under inspection rulings (${a('https://nova.rs/vesti/drustvo/kako-smo-stigli-do-rusenja-sajma-samo-je-jedan-nacin-odbrane/', 'Nova')}). The review draws 10,386 objections, and the commission keeps Halls 1, 2 and 3, the entrance and the administration building, with public uses.</p></li>
+<li><span class="when">6 Oct 2025</span><p>The Government’s decree adds the Fair to the Belgrade Waterfront plan, which grows from 177 to 329 ha.</p></li>
+<li><span class="when">Dec 2025</span><p>The Government decides to amend the plan again over about 39 ha, between Radnička street, the Sugar Refinery, the Hippodrome and the Radnička interchange.</p></li>
+<li><span class="when">Aug 2026</span><p>Fair land and halls outside the kept core pass to Sava Properties 2026, a company owned by the State. Accounts differ on which halls; Hall 1 is not among them.</p></li>
 <li><span class="when">15 May–15 Aug 2027</span><p>EXPO 2027 at Surčin (${a('https://en.wikipedia.org/wiki/Expo_2027_(Belgrade,_Serbia)', 'overview')}). Its halls are meant to become the new fairground afterwards.</p></li>
 </ol>
-<p>Three of the five sites, the Fair, the Hippodrome and the Sugar Refinery, lie on this stretch of the Sava. The refinery was left out of the 2024 draft extension; the Hippodrome is formally outside the plan but is being surrounded by it.</p>
+<p>Three of the five sites, the Fair, the Hippodrome and the Sugar Refinery, lie on this stretch of the Sava. The adopted plan runs “up to the refinery”, and the December 2025 decision uses the refinery and the Hippodrome as boundaries. Neither text places them inside the plan.</p>
 </section>
 
 <section class="sec prose" id="threads">
 <span class="kicker">Reading across</span>
 <h2>Threads that connect the sites</h2>
 <div class="grid2">
-<div class="card"><span class="kicker">Topovske šupe · Hala 1</span><h3>Two fairs, two camps</h3><p>The men held at Topovske šupe who survived the autumn of 1941 were moved to the camp at the old fairground, <i>Staro sajmište</i>. The Fair of 1957 was built on the opposite bank. One law now covers both camp sites.</p></div>
-<div class="card"><span class="kicker">Hipodrom · Šećerana · Hala 1</span><h3>One protected ensemble, one expanding plan</h3><p>The Hippodrome and the refinery lie inside the Topčider ensemble, protected since 1987. Belgrade Waterfront is growing towards them from the north.</p></div>
-<div class="card"><span class="kicker">Generalštab · Šećerana</span><h3>Protection is not a guarantee</h3><p>The Generalštab was a listed monument until the listing was removed. Commentators on the refinery’s sale have drawn the comparison.</p></div>
+<div class="card"><span class="kicker">Topovske šupe · Hala 1</span><h3>Two fairs, two camps</h3><p>The men held at Topovske šupe who survived the autumn of 1941 were moved to the camp at the old fairground, <i>Staro sajmište</i>. The Fair of 1957 was built on the opposite bank. A law of 2020 on the Staro Sajmište Memorial Centre also covers part of Topovske šupe, so far only nominally.</p></div>
+<div class="card"><span class="kicker">Hipodrom · Šećerana · Hala 1</span><h3>One protected ensemble, one expanding plan</h3><p>The Hippodrome and the refinery lie inside the Topčider ensemble, protected since 1987. Since the 2025 decisions, the Belgrade Waterfront plan reaches their edges.</p></div>
+<div class="card"><span class="kicker">Generalštab · Šećerana</span><h3>Protection is not a guarantee</h3><p>The Generalštab was a listed monument until the listing was removed in 2024. The refinery is still a listed monument, and was sold at auction the same year.</p></div>
 <div class="card"><span class="kicker">Generalštab · Hala 1</span><h3>Decisions without competitions</h3><p>In both cases a use was announced before any open procedure. Professional bodies have asked for international competitions.</p></div>
 </div>
 </section>
@@ -91,7 +94,7 @@ exports.context = {
 <div><dt>GUP, PGR, PDR</dt><dd>General urban plan, general regulation plan and detailed regulation plan: the three levels of city planning. A draft is not a plan in force.</dd></div>
 <div><dt>Beograd na vodi</dt><dd>Belgrade Waterfront: a large development on the Sava riverbank by a company owned jointly by an investor from the United Arab Emirates and the Republic of Serbia.</dd></div>
 <div><dt>SANU</dt><dd>Serbian Academy of Sciences and Arts (SASA in English).</dd></div>
-<div><dt>IMS</dt><dd>Institute for Testing of Materials, Belgrade. Its engineers designed the structure of Hall 1 and assessed the Fair’s halls in 2023.</dd></div>
+<div><dt>IMS</dt><dd>Institute for Testing of Materials, Belgrade. Branko Žeželj designed the structure of Hall 1 there, and the Institute assessed the Fair’s halls in 2023.</dd></div>
 <div><dt>KPGT</dt><dd>The theatre that has worked in the Old Sugar Refinery since 1995, now a city cultural institution.</dd></div>
 <div><dt>Sajam / Staro sajmište</dt><dd>The Belgrade Fair of 1957, and the “old fairground” of 1937 across the river, which was a concentration camp during the Second World War. They are different places.</dd></div>
 </dl>
@@ -103,7 +106,7 @@ exports.context = {
 <ul>
 <li>The sun sets just before 16:00 in the first week of December and rises at about 07:00. For video and photogrammetry, plan to work between 10:00 and 15:00.</li>
 <li>It is cold: the forecast for 2–4 December was between −5 and 3 °C, with smog on still days.</li>
-<li>Stay on public ground unless a visit has been arranged. Two of the sites are private land and one is military property.</li>
+<li>Stay on public ground unless a visit has been arranged. Two of the sites are wholly or partly private land, and the Generalštab is state property used by the Ministry of Defence.</li>
 <li>Ask before photographing people, and do not photograph residents at Topovske šupe at all.</li>
 <li>Each site page has its own notes under “Handle with care”.</li>
 </ul>
@@ -188,8 +191,8 @@ exports.about = {
 <section class="sec prose" id="how">
 <span class="kicker">Method</span>
 <h2>Research and its limits</h2>
-<p>The five site pages were researched from public web sources on ${CHECKED}: official acts, institutional websites, professional bodies and the press, most of it in Serbian. The research was assembled with AI assistance and then checked against the sources listed at the end of each page.</p>
-<p>Three claims that carry the most weight were checked again in independent sources: the termination of the Generalštab contract, the change of director at KPGT, and the 2023 structural rating of Hall 1.</p>
+<p>The five site pages were first researched from public web sources on 2 December 2026: official acts, institutional websites, professional bodies and the press, most of it in Serbian. The research was assembled with AI assistance.</p>
+<p>The same material was then kept as a list of dated claims, one dossier per site, and checked in four rounds in which every cited source was opened and read. Many statements turned out to be narrower than first written, or wrongly dated. On ${CHECKED} the pages were aligned with those dossiers, which are published with their sources in the companion ${a('https://3esign.github.io/oa2026-studio/', 'OA2026 studio')}.</p>
 <p>Where sources disagree, the page says so. Where something could not be confirmed, it is listed under “Not confirmed” on that page. Two of the five situations are changing from week to week, so treat every “as of” date literally.</p>
 <p>This guide is a starting point for student work. For a poster or a paper, go to the sources and cite them, not this site.</p>
 </section>

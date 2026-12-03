@@ -7,7 +7,7 @@ const path = require('path');
 
 const ROOT = __dirname;
 const OUT = path.join(ROOT, 'docs');
-const CHECKED = '2 December 2026';
+const CHECKED = '3 December 2026';
 
 const photos = require('./content/photos.json');
 const sites = ['topovske-supe', 'generalstab', 'hipodrom', 'stara-secerana', 'hala-1'].map(s => require('./content/sites/' + s));
